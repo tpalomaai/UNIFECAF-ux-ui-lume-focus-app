@@ -13,6 +13,13 @@ Os apps de foco mais conhecidos (como Forest e timers de Pomodoro) usam **contag
 
 O **Lume** inverte essa lógica: em vez de cobrar, ele **mede**. Um cronômetro progressivo registra quanto tempo a tarefa levou, sem prazo nem alarme. Com o histórico de cada tarefa, a pessoa percebe a própria evolução e melhora naturalmente. Além disso, o app guarda **onde ela parou e qual é o próximo passo**, para que a retomada leve segundos, e não uma hora.
 
+#### Como o Lume responde aos 3 sintomas apontados pela empresa
+| Sintoma do enunciado | Causa identificada na pesquisa | Decisão de UX que resolve | Detalhado em |
+|---|---|---|---|
+| **Baixa adesão** | Contagem regressiva gera ansiedade e sensação de fracasso quando a tarefa não termina a tempo | **Cronômetro progressivo**: mede o tempo em vez de cobrar um prazo — não existe "falhar" | 1.3, tabela "Decisões tomadas para facilitar o uso" |
+| **Abandono nas primeiras interações** | Desconfiança de quem já abandonou apps parecidos (Forest, Pomodoro) antes mesmo de testar a fundo | A tela 01 investe a **primeira frase inteira** em deixar claro "sem contagem regressiva", antes de qualquer outra informação | 1.2, Journey Map — ponto mais baixo da curva é o primeiro acesso |
+| **Dificuldade de uso** | Retomada lenta (30 min a 1 h) e carga cognitiva de lembrar tarefas paralelas | **"Continuar daqui" + botão Retomar** (retomada em 1 toque) e **"Lembrar depois"** (tira a tarefa paralela da cabeça) | 1.3, tabela "Decisões tomadas para facilitar o uso" |
+
 #### Problem Statement
 > **Universitários EAD, profissionais em home office e estudantes de idiomas** que estudam ou trabalham sozinhos, com tempo fragmentado, **precisam de uma forma de manter o foco e retomar o trabalho em segundos, sem a pressão de um prazo**, **para** concluir as tarefas no próprio ritmo em vez de abandonar o app nas primeiras tentativas.
 

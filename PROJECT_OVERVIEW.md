@@ -8,11 +8,11 @@
 ## 🧭 Agora
 | | |
 |---|---|
-| **Fase atual** | **F7 concluída** — vídeo pitch publicado no YouTube · falta só F8 (entrega) |
-| **Próxima ação** | F8 — conferência final (links do README, protótipo público, vídeo) e envio no portal da UniFECAF |
+| **Fase atual** | **F7 concluída** — vídeo pitch publicado no YouTube · F6 ganhou uma frente nova (PDF do documento teórico no Canva) · falta F8 (entrega) |
+| **Próxima ação** | Confirmar com a Paloma o resultado dos subtítulos aplicados no PDF do Canva (págs. 4/5/6) e as pendências da página 7 (em branco) e 8 (contracapa?); depois F8 — conferência final e envio no portal |
 | **Bloqueios** | Nenhum |
 | **Prazo final** | **30/11/2026 (seg)** · faltam 3 dias · meta interna: tudo pronto na **sex 27/11** |
-| **Última atualização** | 27/11/2026 (vídeo pitch publicado: https://youtu.be/vAujLSk3l3M) |
+| **Última atualização** | 27/11/2026 (imagens da jornada corrigidas + subtítulos aplicados no PDF do Canva) |
 
 ## 📍 Continuar daqui
 > F0 concluída: nome **Lume**, direção visual travada (fundo Creme lunar #FFF8EC, Lexend + Sniglet) e repositório no GitHub com toda a estrutura.
@@ -40,7 +40,11 @@
 > **Deck de slides no Canva reprovado e refeito em HTML** 26/11: o primeiro deck gerado por IA no Canva ("Lume — Vídeo Pitch (slides)") foi reprovado por Paloma — títulos pequenos, celular minúsculo, símbolos de texto no lugar de ícones, prints da Library ilegíveis. Novo caminho: os 11 slides passaram a ser montados em HTML/CSS (Playwright renderiza cada um como PNG 1920×1080) em `video-editor/slides-src/` — fontes Lexend/Sniglet e ícones Tabler baixados localmente, recortes ampliados do Figma (paleta, Botão, Card/ContinuarDaqui, telas 03/05) via MCP (5 chamadas). Teste de estilo (slides 5 e 10) aprovado, depois os 11 completos aprovados em grade única. Self-Refine corrigiu uma linha pontilhada cruzando texto e cores de estrelinha fora da paleta.
 > **Slides colados de volta no Canva** 26/11: a pedido da Paloma, as 11 páginas do mesmo deck do Canva (ID `DAHb_Q3KpO4`) foram substituídas pelos PNGs renderizados (upload via MCP, 1 imagem de página inteira por slide) e as anotações do apresentador passaram a ter a narração de `docs/05-slides-narracao.md`. Aprovado por Paloma antes do commit.
 > **docs/05-slides-narracao.md criado** 26/11: tabela com narração, nome do áudio (`narracao/slide-NN.m4a` / `narracao/prototipo.m4a`) e duração estimada por bloco — total ~3:46, dentro do alvo de 3:45 (limite 3:55). É a fonte da verdade da gravação.
-> **Parei aqui:** falta a Paloma gravar a narração slide por slide (conforme docs/05) e a tela do protótipo, depois montar o vídeo com MoviePy usando o mascote aprovado. Histórico completo e detalhado em **[PONTO-DE-RETOMADA.md](PONTO-DE-RETOMADA.md)**.
+> **F7 concluída** ✅ 27/11: Paloma gravou a narração, montou o vídeo e publicou no YouTube não listado (https://youtu.be/vAujLSk3l3M).
+> **Tela 01 redesenhada no Figma** 27/11: mascote trocado por ilustração nova (estrela+prancheta) e 3 indicadores (Foco/Organização/Progresso) adicionados, a pedido da Paloma — reabre as decisões "mascote simples" e "Library congelada" só nesta tela, nada mais mudou.
+> **Imagens da jornada corrigidas** 27/11: `jornada-usuario.png` e `jornada-etapas-objetivos.png` estavam ilegíveis mesmo após 2 rodadas de ajuste de fonte — causa raiz era um `height:1080px;overflow:hidden` herdado do CSS dos slides de vídeo (`b.STYLE_CSS`), que clipava conteúdo sem alterar nenhuma medida de layout do DOM. Corrigido (`height:auto;overflow:visible` explícitos) + fontes convertidas pra pt reais (300dpi) + tabela de etapas reescrita como `<table>` real (sem a coluna "Tela", já coberta pela imagem de jornada). Resultado: 14,5cm de largura nas duas, soma de altura 25,38cm (limite pedido: 26cm). Commit `6ac7b4a`, sem push ainda.
+> **Novo PDF do documento teórico no Canva** 27/11: além do `docs/01-teorico.md` e do deck de slides do vídeo pitch, o documento teórico também está sendo formatado como PDF pro portal, no design "Documento acadêmico A4" (`DAHcFRLMm2Q`, separado do deck `DAHb_Q3KpO4`). Aplicados subtítulos de marcador nas páginas 4/5/6 (seções 1.3/1.4/1.5), no mesmo estilo (caixa alta, índigo) do subtítulo "PROBLEMA" já existente na página 2 — a ferramenta de edição não permitiu copiar letter-spacing/fonte exatos, só cor/tamanho/posição. **Falta confirmar com a Paloma** se o resultado está bom, o que fazer com a página 7 (em branco) e se a página 8 é a contracapa.
+> **Parei aqui:** confirmar o resultado dos subtítulos no Canva e as 2 pendências de página acima; decidir se faz `git push` do commit `6ac7b4a`; depois seguir pra F8 (entrega). Histórico completo e detalhado em **[PONTO-DE-RETOMADA.md](PONTO-DE-RETOMADA.md)**.
 
 ---
 
@@ -77,6 +81,7 @@
 | 🖼️ Slides do vídeo pitch (Canva) | [Lume — Vídeo Pitch (slides)](https://canva.link/3b4h0m8m7m54uqv) | ✅ (11 slides renderizados em HTML, narração nas anotações) |
 | 🎬 Vídeo pitch | [Assistir no YouTube](https://youtu.be/vAujLSk3l3M) | ✅ |
 | 📄 Enunciado do trabalho | (salvar PDF no Vault) | ⏳ |
+| 📄 Documento teórico em PDF (Canva) | [Documento acadêmico A4](https://www.canva.com/d/nqFELZBaT33fbqQ) | 🔵 em andamento (subtítulos das págs. 4/5/6 aplicados 27/11; falta confirmar e resolver págs. 7/8) |
 
 ---
 
@@ -197,7 +202,7 @@ Legenda: ✅ concluída · 🔵 em andamento · ⚪ não iniciada · 🔴 travad
 ### F6 — Textos · 2 h · 🔵
 **Objetivo:** reaproveitar o documento teórico para o README e o vídeo.
 - [x] Documento teórico completo (1.1 a 1.5) — revisado na F5
-- [ ] Exportar o documento teórico no formato pedido pelo portal
+- [ ] Exportar o documento teórico no formato pedido pelo portal — **em andamento 27/11:** PDF formatado no Canva ("Documento acadêmico A4", `DAHcFRLMm2Q`), subtítulos das págs. 4/5/6 aplicados; falta confirmar com a Paloma e resolver págs. 7/8
 - [x] Prompt usado: ver [docs/prompts.md](docs/prompts.md)
 - [x] README: links em tabela no topo, objetivo, fluxo, decisões de design
 - [x] Adicionar 2–3 imagens das telas no README (02 Início, 04 Sessão, 06 Concluída)
@@ -337,6 +342,8 @@ Legenda: ✅ concluída · 🔵 em andamento · ⚪ não iniciada · 🔴 travad
 | 27/11 | Correções nos fundos dos slides do vídeo pitch (prints cortados nos slides 7/8, paleta ilegível, celular do slide 10, fonte "More Sugar" no logo do slide 11) · novos fundos gerados pra 3 slides extras (Tarefas recentes, Lembrar depois, Sessão concluída) | ~1h30 |
 | 27/11 | **Tela 01 (Boas-vindas) redesenhada no Figma**, a pedido da Paloma, pra aproximar de uma referência que ela criou: mascote trocado por uma ilustração nova (estrela com prancheta, fundo lilás) no lugar do componente `Mascote` padrão, e adicionados 3 indicadores (Foco/Organização/Progresso, imagem pronta da Paloma) no espaço antes vazio. Título e subtítulo centralizados; subtítulo quebrado em 2 linhas. **Isso reabre 2 decisões travadas só nesta tela:** o mascote "estrelinha simples" (CLAUDE.md) e a Library congelada (os indicadores são uma imagem solta na tela, não um componente novo) — nada mudou nas outras telas nem na Library · ~14 chamadas Figma MCP no dia | ~25 min |
 | 27/11 | Paloma gravou a narração, montou o vídeo e publicou no YouTube (não listado) — **F7 concluída** ✅. Link colado no README.md e no PROJECT_OVERVIEW.md. Falta só a F8 (entrega) | ~5 min |
+| 27/11 | Imagens `jornada-usuario.png` e `jornada-etapas-objetivos.png` corrigidas: causa raiz (height/overflow herdado de `b.STYLE_CSS`) encontrada após investigação extensa, fontes convertidas pra pt reais (300dpi), tabela reescrita sem a coluna "Tela" · resultado final 14,5cm largura, 25,38cm de altura somada (limite 26cm) · commit `6ac7b4a`, sem push | ~1 h |
+| 27/11 | Subtítulos de marcador aplicados no PDF do Canva "Documento acadêmico A4" (`DAHcFRLMm2Q`), páginas 4/5/6 (seções 1.3/1.4/1.5), estilo espelhado do subtítulo "PROBLEMA" da página 2 · limitação: ferramenta não copia letter-spacing/fonte exatos · pendente confirmar com a Paloma e resolver página 7 (em branco) e 8 (contracapa?) | ~40 min |
 
 ## 🅿️ Estacionamento de ideias (para depois da entrega)
 - Animação do mascote ao concluir sessão

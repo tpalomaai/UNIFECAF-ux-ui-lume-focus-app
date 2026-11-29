@@ -17,6 +17,13 @@ Pensado para quem estuda ou trabalha **sozinho e de forma remota** (universitár
 
 Detalhes completos do problema, usuária e pesquisa em [docs/01-teorico.md § 1.1](docs/01-teorico.md#11-problema-e-usuário).
 
+### Como o Lume responde aos 3 sintomas apontados pela empresa
+| Sintoma | Causa identificada na pesquisa | Decisão de UX que resolve |
+|---|---|---|
+| **Baixa adesão** | Contagem regressiva gera ansiedade e sensação de fracasso | Cronômetro **progressivo** — mede o tempo, não cobra um prazo |
+| **Abandono nas primeiras interações** | Desconfiança de quem já abandonou apps parecidos (Forest, Pomodoro) | A tela 01 abre com "sem contagem regressiva" antes de qualquer outra informação |
+| **Dificuldade de uso** | Retomada lenta (30 min a 1 h) e carga cognitiva de tarefas paralelas | "Continuar daqui" + botão **Retomar** (1 toque) e "Lembrar depois" |
+
 ## Fluxo principal
 ```
 01 Boas-vindas → 02 Início → 03 Escolher tarefa → 04 Sessão em andamento ⇄ 05 Lembrar depois → 06 Sessão concluída → 02 Início
