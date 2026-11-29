@@ -23,7 +23,7 @@ flowchart LR
   F -->|Salvar e sair| B
 ```
 
-A decisão "Tem sessão anterior salva?" é o que torna este um **User Flow** de verdade (com alternativas), e não um *Task Flow* puramente linear: ela determina se o card "Continuar daqui" aparece preenchido ou vazio — ambos já construídos como variantes do mesmo componente na Library (ver docs/figma-ids.md, `Card/ContinuarDaqui`).
+A decisão "Tem sessão anterior salva?" é o que torna este um **User Flow** de verdade (com alternativas), e não um *Task Flow* puramente linear: ela determina se o card "Continuar daqui" aparece preenchido ou vazio — ambos já construídos como variantes do mesmo componente na Library (`Card/ContinuarDaqui`, variantes "Com conteúdo" e "Vazio").
 
 ## Telas
 | Frame | Objetivo | Elementos (de cima para baixo) | Ação principal | Navega para |

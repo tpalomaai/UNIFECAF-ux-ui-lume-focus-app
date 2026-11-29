@@ -210,7 +210,7 @@ O fluxo completo, com o caminho feliz **e** o ponto de decisão real do produto,
 | Animação do mascote ao concluir a sessão | Baixo (por ora) | Médio | 🧩 Tarefa menor | ⏸️ Estacionada para depois da entrega |
 | Modo escuro completo (além da tela de foco) | Baixo (fora do modo foco) | Alto | 🚫 Evitar por ora | ⏸️ Estacionada para depois da entrega |
 
-> As duas ideias estacionadas estão registradas em 🅿️ Estacionamento de ideias do `PROJECT_OVERVIEW.md` — não foram descartadas, só adiadas por terem esforço desproporcional ao impacto nesta entrega.
+> As duas ideias estacionadas não foram descartadas, só adiadas por terem esforço desproporcional ao impacto nesta entrega.
 
 ---
 
